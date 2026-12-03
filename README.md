@@ -5,3 +5,4 @@ Users must follow password complexity requirements when creating their account.
 
 HOW TO OPEN
 http://localhost:8000/index.php
+xampp must be on with Apache and MySQL active
